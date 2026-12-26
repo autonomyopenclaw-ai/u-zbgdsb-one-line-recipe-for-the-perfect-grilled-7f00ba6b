@@ -8,8 +8,8 @@ import os
 
 RECIPE = (
     "Mayo outside two sourdough slices, sharp cheddar and Gruyère between, "
-    "low heat in a dry covered pan, 4 min/side until golden — a lid traps "
-    "steam so the cheese melts before the bread burns"
+    "cook covered in a dry pan over low heat 4 min/side until golden — "
+    "the lid traps steam so the cheese melts before the bread burns"
 )
 
 
